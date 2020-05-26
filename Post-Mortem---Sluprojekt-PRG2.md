@@ -5,8 +5,7 @@ Syftet med detta slutprojekt var att tillverka ett chatt-program med hjälp utav
 ## BAKGRUND
 
 Planeringen genomfördes via ett Trellobräde, samt inspiration från tidigare exempel.
-Planeringen bestod av följande:
-
+Planeringen bestod av följande, se länken nedan:
 https://drive.google.com/file/d/1a5cYEqQUtcwmj2AChCteXYLf37vzu6GS/view
 
 
