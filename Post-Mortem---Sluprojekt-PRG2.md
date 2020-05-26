@@ -15,9 +15,9 @@ Filhanteringssystemet och GUI:t gick, på det stora hela, väldigt lätt att gen
 
 ## NEGATIVA ERFARENHETER
 
-Nätverksdelen var ett svårt moment som tog en lång tid att försöka lösa. Det gick till slut, men det var onekligen inte min starka sida.
+Nätverksdelen var ett svårt moment som tog en lång tid att försöka lösa. Det gick till slut, men det var onekligen inte min starka sida. Att få till kommunikationen mellan servern och GUI:t var svårt, men det löste sig någorlunda bra i slutändan.
 
 ## SAMMANFATTNING
 
-Slutligen anser jag att detta projekt gick ganska bra. 
+Slutligen anser jag att detta projekt gick ganska bra. Projektet blev inte klart, men processen påvisar att framsteg har gjorts varje lektion, om än små sådana. Personligen anser jag att jag kan lära mig utav problemen med nätverksdelen för att sedan kunna använda en bättre lösningsstrategi i framtiden. 
 
